@@ -1,4 +1,4 @@
-Welcome to the TA-Portal wiki!
+## Welcome to the TA-Portal wiki!
 
 This project is using the following stack
 
